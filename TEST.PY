@@ -1,1 +1,3 @@
-hi = "hello"
+hello = "hello"
+hey = "hey"
+hi = "hi"
